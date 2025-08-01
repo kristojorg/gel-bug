@@ -1,5 +1,4 @@
 import { createClient } from "gel";
-import e from "./dbschema/edgeql-js";
 
 const client = createClient(); // get connection details automatically
 
